@@ -5,7 +5,7 @@ Given an integer array `nums` and an integer `k`, return the `k` most frequent e
 ## First approach - `Counter.most_common` (`counter.py`)
 
 ```python
-return [num for num, _ in Counter(nums).most_common(k)]
+return [item[0] for item in Counter(nums).most_common(k)]
 ```
 
 Count occurrences, then pick the `k` largest counts. Under the hood, `most_common(k)` uses `heapq.nlargest`, so it keeps a heap of size `k`.
@@ -21,12 +21,12 @@ Count occurrences, then pick the `k` largest counts. Under the hood, `most_commo
 
 ```python
 freq = [[] for _ in range(len(nums) + 1)]
-for num, c in counts.items():
-    freq[c].append(num)
+for n, c in counts.items():
+    freq[c].append(n)
 
 for i in range(len(freq) - 1, 0, -1):
-    for num in freq[i]:
-        res.append(num)
+    for n in freq[i]:
+        res.append(n)
         if len(res) == k:
             return res
 ```

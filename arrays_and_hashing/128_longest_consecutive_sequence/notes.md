@@ -9,12 +9,12 @@ Given an unsorted array of integers `nums`, return the length of the longest con
 3. Only from a start, count upward while `num + length` is in the set, and keep the max.
 
 ```python
-num_set = set(nums)
+hash_set = set(nums)
 res = 0
-for num in num_set:
-    if num - 1 not in num_set:          # start of a sequence
+for num in hash_set:
+    if num - 1 not in hash_set:          # start of a sequence
         length = 1
-        while num + length in num_set:
+        while num + length in hash_set:
             length += 1
         res = max(res, length)
 ```

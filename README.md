@@ -1,1 +1,18 @@
 # dsa-notebook
+
+My solutions and notes for LeetCode problems.
+
+## Blind 75
+
+### Arrays & Hashing
+
+| # | Problem | Difficulty | Notes |
+|---|---|---|---|
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [notes](arrays_and_hashing/217_contains_duplicate/notes.md) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [notes](arrays_and_hashing/242_valid_anagram/notes.md) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [notes](arrays_and_hashing/1_two_sum/notes.md) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [notes](arrays_and_hashing/49_group_anagrams/notes.md) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [notes](arrays_and_hashing/347_top_k_frequent_elements/notes.md) |
+| 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | [notes](arrays_and_hashing/271_encode_and_decode_strings_explanation/notes.md) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [notes](arrays_and_hashing/238_product_of_array_except_self/notes.md) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | [notes](arrays_and_hashing/128_longest_consecutive_sequence/notes.md) |

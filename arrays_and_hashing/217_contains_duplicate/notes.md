@@ -16,7 +16,7 @@ return len(set(nums)) < len(nums)
 
 ## Q&A
 
-**Why a set rather than a list for `seen`?**
+**Why a set rather than a list for `hashset`?**
 `x in list` is O(n), which makes the whole algorithm O(n²). `x in set` is O(1) on average because sets are hash tables.
 
 **Hash set vs. the one-liner: which is better?**
