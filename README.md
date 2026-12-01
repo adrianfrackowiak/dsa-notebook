@@ -16,3 +16,9 @@ My solutions and notes for LeetCode problems.
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | [notes](arrays_and_hashing/271_encode_and_decode_strings_explanation/notes.md) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [notes](arrays_and_hashing/238_product_of_array_except_self/notes.md) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | [notes](arrays_and_hashing/128_longest_consecutive_sequence/notes.md) |
+
+### Stack
+
+| # | Problem | Difficulty | Notes |
+|---|---|---|---|
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [notes](stack/20_valid_parentheses/notes.md) |
