@@ -22,3 +22,11 @@ My solutions and notes for LeetCode problems.
 | # | Problem | Difficulty | Notes |
 |---|---|---|---|
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [notes](stack/20_valid_parentheses/notes.md) |
+
+### Two Pointers
+
+| # | Problem | Difficulty | Notes |
+|---|---|---|---|
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [notes](two_pointers/125_valid_palindrome/notes.md) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [notes](two_pointers/15_3sum/notes.md) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [notes](two_pointers/11_container_with_most_water/notes.md) |
