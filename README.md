@@ -37,3 +37,5 @@ My solutions and notes for LeetCode problems.
 |---|---|---|---|
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | [notes](sliding_window/121_best_time_to_buy_and_sell_stock/notes.md) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [notes](sliding_window/3_longest_substring_without_repeating_characters/notes.md) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [notes](sliding_window/424_longest_repeating_character_replacement/notes.md) |
+| 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | [notes](sliding_window/76_minimum_window_substring/notes.md) |
